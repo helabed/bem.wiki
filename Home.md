@@ -8,6 +8,10 @@ The Store front has many products grouped in Categories and Sub-Categories, and 
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_store_front_1.png)
 
-The cart allows the user to edit it for quantities before checking out.
+The Shopping cart allows the user to edit it for quantities before checking out.
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_shopping_cart_1.png)
+
+The Shopping cart allows for a quick checking out.
+
+![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_shopping_cart_2.png)
