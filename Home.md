@@ -2,7 +2,7 @@ Welcome to the bem wiki!
 
 BEM standing for Beyt El Mouneh (BEM) is micro version of a shopping cart for a real brick and mortar store front. 
 
-BEM has a Store front and separate Administration section.
+BEM has a **Store front** and separate **Administration section**.
 
 The Store front has many products grouped in Categories and Sub-Categories, and Sub-Sub-Categories, and deeper if need be.
 
@@ -10,3 +10,4 @@ The Store front has many products grouped in Categories and Sub-Categories, and 
 
 The cart allows the user to edit it for quantities before checking out.
 
+![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_shopping_cart_1.png)
