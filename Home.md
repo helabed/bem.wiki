@@ -65,5 +65,8 @@ The Admin can see the Users Listing page with related Orders for each user, and 
 ![Admin Pages](https://depot.rubywebworks.com/system/bem_users_w_related_orders_w_related_line_items_for_each_order.png)
 
 
+# Acknowledgement
+1. BEM was inspired by the Shopping Cart in Agile Web Development with Rails - Fourth Edition - for Rails 3.1
+![AWDWR](https://depot.rubywebworks.com/system/AWDWR_rails_3.1.png)
 
 
