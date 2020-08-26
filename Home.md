@@ -72,6 +72,12 @@ The Admin can see the Users Listing page with related Orders for each user, and 
 ![The Rails Tutorial - 3.1](https://depot.rubywebworks.com/system/rails_tutorial_3.2_michael_hartl.png)
 3. The Admin Section leaned very heavily on the ActiveScaffold project for the views.
 https://github.com/activescaffold/active_scaffold
+4. Last but not least - We are riding on the shoulders of giants:
+* The Rails community
+* The Ruby community
+* The Javascript community
+* The Linux community
+* The open source world
 
 
 
