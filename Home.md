@@ -20,6 +20,10 @@ The User gets a confirmation email similar to this.
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_confirmation_email.png)
 
-The Admin User can access the **Administration section** where they can Create/Update/Delete Products in-line.
+The Admin User can access the **Administration section** where they can Create/Update/Delete (CRUD) Products in-line, i.e without leaving the Products listing.
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_products_w_inline_editing.png)
+
+The Admin can also access the Categories where they can CRUD Categories, Sub-Categories in-line also.
+
+![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_Categories.png)
