@@ -26,4 +26,4 @@ The Admin User can access the **Administration section** where they can Create/U
 
 The Admin can also access the Categories where they can CRUD Categories, Sub-Categories in-line also.
 
-![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_Categories.png)
+![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_categories.png)
