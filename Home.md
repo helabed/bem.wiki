@@ -67,6 +67,9 @@ The Admin can see the Users Listing page with related Orders for each user, and 
 
 # Acknowledgement
 1. BEM was inspired by the Shopping Cart in Agile Web Development with Rails - Fourth Edition - for Rails 3.1
-![AWDWR](https://depot.rubywebworks.com/system/AWDWR_rails_3.1.png)
+![AWDWR - 4th Edition - Rails 3.1](https://depot.rubywebworks.com/system/AWDWR_rails_3.1.png)
+2. User Authentication from scratch for the Sign Up (registration), Sign In (login), and Sign Out (logout) and User authorization was inspired from what I learned from reading Michael Hartl book - Rails Tutorial version 3.2
+![The Rails Tutorial - 3.1](https://depot.rubywebworks.com/system/rails_tutorial_3.2_michael_hartl.png)
+
 
 
