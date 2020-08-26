@@ -19,3 +19,7 @@ The Shopping cart allows for a quick checking out.
 The User gets a confirmation email similar to this.
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_confirmation_email.png)
+
+The Admin User can access the **Administration section** where they can Create/Update/Delete Products in-line.
+
+![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_products_w_inline_editing.png)
