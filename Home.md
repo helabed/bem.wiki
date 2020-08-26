@@ -44,7 +44,21 @@ The Admin can maintain/CRUD Products from Sub-Categories or Sub-Sub-Categories i
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_product_editing_from_sub_sub_categories.png)
 
+The Admin can see the Orders Listing.
 
+![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_orders.png)
+
+The Admin can see the Orders with related line-items without leaving the Orders Listing page.
+
+![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_orders_w_related_line_items.png)
+
+The Admin can see the Orders with related line-items without leaving the Orders Listing page.
+
+![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_orders_w_related_line_items.png)
+
+The Admin can see the Users Listing page.
+
+![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_users.png)
 
 
 
