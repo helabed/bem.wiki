@@ -64,6 +64,10 @@ The Admin can see the Users Listing page with related Orders for each user.
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_users_w_related_orders.png)
 
+The Admin can see the Users Listing page with related Orders for each user, and for each Order, its related LineItems.
+
+![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_users_w_related_orders_w_related_line_items_for_each_order.png)
+
 
 
 
