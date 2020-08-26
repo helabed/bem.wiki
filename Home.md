@@ -24,7 +24,7 @@ The Admin User can access the **Administration section** where they can Create/U
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_products_w_inline_editing.png)
 
-The Admin can also access the Categories where they can CRUD Categories, Sub-Categories in-line also.
+The Admins can also access the Categories where they can maintain/CRUD Categories, Sub-Categories in-line also.
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_categories.png)
 
@@ -52,10 +52,6 @@ The Admin can see the Orders with related line-items without leaving the Orders 
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_orders_w_related_line_items.png)
 
-The Admin can see the Orders with related line-items without leaving the Orders Listing page.
-
-![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_orders_w_related_line_items.png)
-
 The Admin can see the Users Listing page.
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_users.png)
@@ -64,7 +60,7 @@ The Admin can see the Users Listing page with related Orders for each user.
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_users_w_related_orders.png)
 
-The Admin can see the Users Listing page with related Orders for each user, and for each Order, its related LineItems.
+The Admin can see the Users Listing page with related Orders for each user, and for each Order - its related LineItems.
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_users_w_related_orders_w_related_line_items_for_each_order.png)
 
