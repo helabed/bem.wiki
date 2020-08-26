@@ -36,5 +36,12 @@ The Admin can edit related Products in-line from the Category listing page.
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_categories_with_inline_product_editing.png)
 
+The Admin can maintain CRUD Categories, Sub-Categories, Sub-Sub-Categories in-line from the Category listing page.
+
+![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_categories_with_sub_sub_categories.png)
+
+
+
+
 
 
