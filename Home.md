@@ -4,6 +4,10 @@ BEM stands for Beyt El Mouneh (BEM). It was a micro version of a shopping cart f
 
 BEM has a **Store front** and a separate **Administration section**.
 
+A quick screen cast overview on YouTube: https://youtu.be/UCh_GUujawo 
+
+![Store Front and Administration section](https://youtu.be/UCh_GUujawo)
+
 The Store front has many products grouped in Categories and Sub-Categories, and Sub-Sub-Categories, and deeper if need be.
 
 ![Store Front with Categories and Sub-Categories](https://depot.rubywebworks.com/system/bem_store_front_1.png)
