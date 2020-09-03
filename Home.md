@@ -9,8 +9,6 @@ A quick BEM Overview on YouTube: https://youtu.be/UCh_GUujawo
 [![Store Front and Administration section](https://img.youtube.com/vi/UCh_GUujawo/0.jpg)](https://www.youtube.com/watch?v=UCh_GUujawo)
 
 
-[![Store Front and Administration section Overview](https://depot.rubywebworks.com/system/bem_categories.png)](https://youtu.be/UCh_GUujawo)
-
 
 
 The Store front has many products grouped in Categories and Sub-Categories, and Sub-Sub-Categories, and deeper if need be.
